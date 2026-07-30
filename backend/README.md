@@ -11,7 +11,7 @@ Use Python 3.11+. From the project root:
     pip install -r backend/requirements.txt
     Copy-Item backend/.env.example backend/.env
 
-Edit .env with a valid key and Gemma provider endpoint. The default client sends an OpenAI-compatible chat-completions payload; adapt only gemma.py if your provider differs.
+Edit .env with a valid Google Gen AI API key. The backend uses the official `google-genai` SDK and does not need an API endpoint URL.
 
 ## Run
 
@@ -24,9 +24,7 @@ OpenAPI docs: http://localhost:8000/docs. Liveness endpoint: GET /health.
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | GEMMA_API_KEY | Yes | Bearer credential for the provider. |
-| GEMMA_API_URL | Yes | Gemma chat-completions endpoint. |
-| GEMMA_MODEL | No | Defaults to gemma-3-27b-it. |
-| GEMMA_TIMEOUT_SECONDS | No | Defaults to 45. |
+| GEMMA_MODEL | No | Defaults to models/gemma-4-31b-it. |
 
 Never commit .env or a real API key.
 
