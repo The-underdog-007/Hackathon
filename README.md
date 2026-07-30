@@ -16,36 +16,77 @@ It analyzes system prompts for security vulnerabilities, generates red-team atta
 
 ## Tech Stack
 
-Frontend
+### Frontend
 - HTML
 - Tailwind CSS
 - JavaScript
 
-Backend
+### Backend
 - FastAPI
 - Google GenAI SDK
 - Python
 
-Model
+### Model
 - Gemma 4 31B IT
 
 ## Installation
 
-Clone the repository
+Clone the repository:
 
 ```bash
 git clone <repository-url>
-cd Hackathon
+cd hackathonreal1
 ```
 
-Install backend dependencies
+Install the backend dependencies:
 
 ```bash
 cd backend
 pip install -r requirements.txt
+cd ..
 ```
 
-Create a `.env` file inside the `backend` folder.
+Create a `.env` file inside the `backend` folder:
+
+```env
+GOOGLE_API_KEY=your_google_ai_api_key
+```
+
+## Running the Project
+
+Start the entire application with a single command:
+
+```bash
+python run.py
+```
+
+This will:
+- Start the FastAPI backend.
+- Open the frontend automatically in your default browser.
+
+## Project Structure
+
+```
+hackathonreal1/
+│
+├── backend/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── .env.example
+│   └── ...
+│
+├── frontend/
+│   ├── index.html
+│   ├── dashboard.js
+│   └── ...
+│
+├── run.py
+└── README.md
+```
+
+## Environment Variables
+
+Create a file named `.env` inside the `backend` directory.
 
 Example:
 
@@ -53,21 +94,7 @@ Example:
 GOOGLE_API_KEY=your_google_ai_api_key
 ```
 
-Start the backend
-
-```bash
-uvicorn app:app --reload
-```
-
-Open `frontend/index.html` in your browser.
-
-## Project Structure
-
-```
-backend/
-frontend/
-README.md
-```
+A `.env.example` file is included for reference.
 
 ## Team
 
